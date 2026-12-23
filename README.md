@@ -12,7 +12,7 @@ Solvigie est une plateforme web qui aide à suivre une installation solaire. Ell
 
 ![Aperçu animé de la plateforme Solvigie](images/demo.gif)
 
-▶ [Voir la vidéo complète avec le son (47 s)](Solvigie_presentation.mp4)
+https://github.com/user-attachments/assets/df76663e-5b80-498a-a758-8169b690b460
 
 > Les images et la vidéo montrent le mode démonstration : les valeurs affichées sont simulées, y compris les résultats de détection. Le modèle d'IA fonctionne sur le serveur Python.
 
